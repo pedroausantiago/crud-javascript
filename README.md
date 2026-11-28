@@ -2,6 +2,10 @@
 
 Sistema CRUD desenvolvido em JavaScript puro para a disciplina de Desenvolvimento Front-End do IFMG – Campus Ibirité.
 
+## Aplicação
+
+[Acessar o projeto](https://crud-javascript-steel.vercel.app/)
+
 ## Funcionalidades
 
 - Adicionar itens.
